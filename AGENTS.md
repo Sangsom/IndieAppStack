@@ -20,5 +20,5 @@ This version has breaking changes — APIs, conventions, and file structure may 
 - Article diagrams and SVGs live under `public/content-visuals/articles/`.
 - Category hub UI can ship in app code on deploy, but category metadata and tool page bodies still come from the seeded database.
 - Brand voice is calm and plain-spoken: no contractions, no superlative claims, no fake hands-on testing, Oxford comma, no emoji, and an institutional IndieAppStack byline. The profile is `.dm-hub/indieappstack/brand-profile.md`.
-- Content Calendar tasks run through `.claude/rd-web/bin/rd-web`. Finish content work at Review until the user asks to publish, and do not change Notion status outside that CLI.
+- Finish Content Calendar work at Review until the user asks to publish.
 - Affiliate CTAs use internal `/go/<slug>` redirects with disclosure before the link.

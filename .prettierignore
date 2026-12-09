@@ -9,6 +9,6 @@ next-env.d.ts
 # dm-hub tooling data (machine-written brand profiles, per engagement)
 .dm-hub
 
-# Content-writer run artifacts and rd-web local state
+# Content-writer run artifacts and local agent state
 output
 .claude
